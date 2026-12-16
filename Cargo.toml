@@ -1,0 +1,18 @@
+[package]
+name = "ara783"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 783 Cache de Consultas — reaproveitar sem dado velho, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara783"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara783"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
